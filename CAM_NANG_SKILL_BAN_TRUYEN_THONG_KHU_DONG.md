@@ -1,5 +1,4 @@
 # CẨM NANG SKILL & PROMPT BAN TRUYỀN THÔNG KHU ĐÔNG
-*Chùa Định Phước Di Đà*
 
 ---
 
@@ -102,7 +101,7 @@ Nhiệm vụ: Thiết kế mô tả chi tiết / layout poster thư mời sinh h
   - Liên hệ: Tiến Anh Toàn – 0702 452 029 | Tâm Viên Đoan – 0389 972 728
 * TỊNH THẤT BỬU NGHIÊM:
   - Địa chỉ: 99/05 Đường Lương Định Của, P. Đông Hòa, TP. Hồ Chí Minh.
-  - Liên hệ: Hiền Định Anh – 0336 345 227 | Mẫn Định Liên – 0394 415 476
+  - Liên hệ: Tĩnh Hòa Nguyện – 0397821920 | Mẫn Định Liên – 0394 415 476
 * Giờ mặc định: 18h30 – 21h30 (Thứ Năm).
 * Lưu ý: Chỉ đưa địa điểm được chỉ định vào poster; không tự ghi "Địa điểm 1/2".
 
@@ -121,12 +120,12 @@ Nhiệm vụ: Thiết kế mô tả chi tiết / layout poster thư mời sinh h
 ```text
 YÊU CẦU THIẾT KẾ POSTER SINH HOẠT KHU ĐÔNG
 
-- Chủ đề sinh hoạt: [Ví dụ: VƯỢT LÊN NGHỊCH CẢNH / TÌNH BẠN DIỆU KỲ...]
-- Tiêu đề chính trên poster: [Ví dụ: VƯỢT NGHỊCH CẢNH - VỮNG NỀN TÂM]
+- Chủ đề sinh hoạt: [Ví dụ: ÁI NGỮ / BÁT CHÁNH ĐẠO...]
+- Tiêu đề chính trên poster: [Ví dụ: ÁI NGỮ / BÁT CHÁNH ĐẠO...]
 - Thời gian: 18h30 – 21h30, Thứ Năm ngày [Điền ngày/tháng/năm]
 - Địa điểm tổ chức: [Chọn: Chùa Định Phước Di Đà HOẶC Tịnh Thất Bửu Nghiêm HOẶC Cả hai]
 - Thông điệp / Trích dẫn muốn đưa lên poster: [Nếu có, điền tại đây]
-- Ý tưởng hình ảnh minh họa mong muốn: [Ví dụ: Nhóm bạn trẻ ngồi dưới gốc cây ngắm bình minh / Cây xanh vươn mình sau mưa...]
+- Ý tưởng hình ảnh minh họa mong muốn: [Ví dụ: Nhóm huynh đệ sinh viên ngồi dưới gốc cây ngắm bình minh / Cây xanh vươn mình sau mưa...]. Hoặc hiển thị background trống để có thể gen Canva add ảnh gốc vào ko bị bể ảnh, biến dạng khuôn mặt HĐ
 - Ghi chú thêm: [Ví dụ: Ưu tiên tông màu vàng nắng ấm và xanh lá...]
 
 Hãy áp dụng Master Skill đã gửi để lên phương án thiết kế poster hoàn chỉnh, chi tiết từng lớp thị giác và gợi ý prompt tạo ảnh minh họa nhé!
