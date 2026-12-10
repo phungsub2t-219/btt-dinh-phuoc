@@ -38,7 +38,7 @@
 | Cơ sở | Địa chỉ | Đầu mối liên hệ cố định |
 | :--- | :--- | :--- |
 | **Chùa Định Phước Di Đà** | 35/6A, Tân Hòa, P. Đông Hòa, TP. Hồ Chí Minh | • Tiến Anh Toàn: `0702 452 029`<br>• Tâm Viên Đoan: `0389 972 728` |
-| **Tịnh Thất Bửu Nghiêm** | 99/05 Đường Lương Định Của, P. Đông Hòa, TP. Hồ Chí Minh | • Hiền Định Anh: `0336 345 227`<br>• Mẫn Định Liên: `0394 415 476` |
+| **Tịnh Thất Bửu Nghiêm** | 99/05 Đường Lương Định Của, P. Đông Hòa, TP. Hồ Chí Minh | • Tĩnh Hòa Nguyện: `0397 821 920`<br>• Mẫn Định Liên: `0394 415 476` |
 
 * **Khung giờ sinh hoạt mặc định:** 18h30 – 21h30 (Thứ Năm hàng tuần).
 * **Quy tắc tuyệt đối:** Không tự sáng tác số điện thoại, không tự sửa địa chỉ chùa.
@@ -202,7 +202,7 @@ Lưu ý quan trọng:
 🚩 Địa chỉ: 99/05 Đường Lương Định Của, P. Đông Hòa, TP. Hồ Chí Minh
 🕖 Thời gian: 18h30 – 21h30
 ☎️ Liên hệ:
-• Hiền Định Anh: 0336 345 227
+• Tĩnh Hòa Nguyện: 0397 821 920
 • Mẫn Định Liên: 0394 415 476
 
 ### Trường hợp B: Sinh hoạt CHUNG 2 Tổ tại Chùa Định Phước Di Đà
@@ -212,7 +212,7 @@ Lưu ý quan trọng:
 
 Thông tin hỗ trợ:
 - Tiến Anh Toàn: 0702 452 029
-- Hiền Định Anh: 0336 345 227
+- Tĩnh Hòa Nguyện: 0397 821 920
 
 ## 5. BẢNG PHÂN BIỆT VỚI BÀI ĐĂNG MENU BẾP
 - Thư mời sinh hoạt: Tập trung vào chủ đề tu học, ý nghĩa đạo đức, thiền định, rèn luyện. Luôn có thông tin 2 Tổ.
@@ -278,7 +278,7 @@ Chúng con kính mời quý Cô Chú, thương mời toàn thể Huynh Đệ cù
 🚩 Địa chỉ: 99/05 Đường Lương Định Của, P. Đông Hòa, TP. Hồ Chí Minh
 🕖 Thời gian: 18h30 – 21h30, Thứ Năm (ngày 19/11/2026)
 ☎️ Liên hệ:
-• Hiền Định Anh: 0336 345 227
+• Tĩnh Hòa Nguyện: 0397 821 920
 • Mẫn Định Liên: 0394 415 476
 
 "Looking forward to meeting all beloved Brethren, at Dinh Phuoc Di Da – the place where we sow seeds of peace and love together! 🌻🤍"
